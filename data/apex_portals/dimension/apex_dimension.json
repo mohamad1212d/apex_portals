@@ -1,0 +1,15 @@
+{
+  "type": "apex_portals:apex_dimension",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:overworld",
+    "biome_source": {
+      "type": "minecraft:checkerboard",
+      "scale": 6,
+      "biomes": [
+        "apex_portals:apex_forest",
+        "minecraft:desert"
+      ]
+    }
+  }
+}

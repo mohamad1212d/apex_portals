@@ -1,0 +1,12 @@
+{
+  "structures": [
+    { "structure": "apex_portals:apex_pyramid", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 987654,
+    "spacing": 34,
+    "separation": 10,
+    "spread_type": "linear"
+  }
+}
