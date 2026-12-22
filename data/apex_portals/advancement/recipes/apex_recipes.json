@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_apex_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "apex_portals:apex_ore_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_apex_ingot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "apex_portals:apex_sword",
+      "apex_portals:apex_pickaxe",
+      "apex_portals:apex_axe",
+      "apex_portals:apex_shovel",
+      "apex_portals:apex_chestplate_smithing"
+    ]
+  }
+}

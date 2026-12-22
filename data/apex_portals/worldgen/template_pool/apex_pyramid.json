@@ -1,0 +1,15 @@
+{
+  "name": "apex_portals:apex_pyramid",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "apex_portals:apex_pyramid",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ]
+}

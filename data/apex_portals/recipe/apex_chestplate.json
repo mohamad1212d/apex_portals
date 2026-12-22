@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"pattern": [
+		"X X",
+		"XXX",
+		"XXX"
+	],
+	"key": {
+		"X": "apex_portals:apex_ore_ingot"
+	},
+	"result": {
+		"id": "apex_portals:apex_chestplate",
+		"count": 1
+	}
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A",
+    "A",
+    "O"
+  ],
+  "key": {
+    "A": "apex_portals:apex_ore_ingot",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "apex_portals:apex_sword",
+    "count": 1
+  }
+}

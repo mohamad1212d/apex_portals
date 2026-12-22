@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:smelting",
+	"ingredient": "apex_portals:raw_apex_ore",
+	"result": {
+		"id": "apex_portals:apex_ore_ingot"
+	},
+	"experience": 0.7,
+	"cookingtime": 200
+}
