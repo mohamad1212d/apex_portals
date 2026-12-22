@@ -1,0 +1,19 @@
+{
+  "block.apex_portals.apex_ore": "Apex Ore",
+  "item.apex_portals.raw_apex_ore": "Raw Apex Ore",
+  "item.apex_portals.apex_ore_ingot": "Apex Ore Ingot",
+  "item.apex_portals.apex_helmet": "Apex Helmet",
+  "item.apex_portals.apex_chestplate": "Apex Chestplate",
+  "item.apex_portals.apex_leggings": "Apex Leggings",
+  "item.apex_portals.apex_boots": "Apex Boots",
+  "item.apex_portals.apex_sword": "Apex Sword",
+  "item.apex_portals.apex_axe": "Apex Axe",
+  "item.apex_portals.apex_pickaxe": "Apex Pickaxe",
+  "item.apex_portals.apex_shovel": "Apex Shovel",
+  "block.apex_portals.apex_log": "Apex Log",
+  "block.apex_portals.apex_leaves": "Apex Leaves",
+  "block.apex_portals.apex_sapling": "Apex Sapling",
+  "itemGroup.apex_portals.apex_tab": "Apex Portal",
+  "advancements.apex_portals.full_armor.title": "Apex Full Armor!",
+  "advancements.apex_portals.full_armor.description": "Obtain and wear a full suit of Apex armor"
+}

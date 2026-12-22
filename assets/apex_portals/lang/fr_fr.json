@@ -1,0 +1,21 @@
+{
+  "itemGroup.apex_portals.apex_tab": "Apex Portals",
+  "itemGroup.better_apex_end_nether.better_apex": "Apex Portals",
+  
+  "item.apex_portals.raw_apex_ore": "Minerai d'Apex Brut",
+  "item.apex_portals.apex_ore_ingot": "Lingot d'Apex",
+  "item.apex_portals.apex_ore": "Minerai d'Apex",
+  
+  "item.apex_portals.apex_sword": "Épée en Apex",
+  "item.apex_portals.apex_pickaxe": "Pioche en Apex",
+  "item.apex_portals.apex_axe": "Hache en Apex",
+  "item.apex_portals.apex_shovel": "Pelle en Apex",
+  
+  "item.apex_portals.apex_helmet": "Casque en Apex",
+  "item.apex_portals.apex_chestplate": "Plastron en Apex",
+  "item.apex_portals.apex_leggings": "Jambières en Apex",
+  "item.apex_portals.apex_boots": "Bottes en Apex",
+  
+  "advancements.apex_portals.full_armor.title": "Armure d'Apex Complète !",
+  "advancements.apex_portals.full_armor.description": "Obtenez et équipez une armure complète en Apex"
+}

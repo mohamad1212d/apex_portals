@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "apex_portals:apex" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "apex_portals:apex" }
+    ]
+  }
+}

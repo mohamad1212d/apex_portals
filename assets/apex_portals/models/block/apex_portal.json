@@ -1,0 +1,15 @@
+{
+    "textures": {
+        "particle": "apex_portals:block/apex_portal"
+    },
+    "elements": [
+        {
+            "from": [0, 0, 7],
+            "to": [16, 16, 9],
+            "faces": {
+                "north": { "uv": [0, 0, 16, 16], "texture": "#particle" },
+                "south": { "uv": [0, 0, 16, 16], "texture": "#particle" }
+            }
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=y": { "model": "apex_portals:block/apex_log" },
+    "axis=x": { "model": "apex_portals:block/apex_log", "x": 90, "y": 90 },
+    "axis=z": { "model": "apex_portals:block/apex_log", "x": 90 }
+  }
+}

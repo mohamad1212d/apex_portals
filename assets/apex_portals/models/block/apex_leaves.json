@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "apex_portals:block/apex_leaves"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "itemGroup.apex_portals.apex_tab": "أيبكس بورتالز",
+  "itemGroup.better_apex_end_nether.better_apex": "أيبكس بورتالز",
+  
+  "item.apex_portals.raw_apex_ore": "الأيبكس الخام",
+  "item.apex_portals.apex_ore_ingot": "سبيكة الأيبكس",
+  "item.apex_portals.apex_ore": "خام الأيبكس",
+  
+  "item.apex_portals.apex_sword": "سيف الأيبكس",
+  "item.apex_portals.apex_pickaxe": "معول الأيبكس",
+  "item.apex_portals.apex_axe": "فأس الأيبكس",
+  "item.apex_portals.apex_shovel": "مجرفة الأيبكس",
+  
+  "item.apex_portals.apex_helmet": "خوذة الأيبكس",
+  "item.apex_portals.apex_chestplate": "درع صدر الأيبكس",
+  "item.apex_portals.apex_leggings": "سروال الأيبكس",
+  "item.apex_portals.apex_boots": "حذاء الأيبكس",
+  "advancements.apex_portals.full_armor.title": "أدوات الأيبكس الكاملة!",
+  "advancements.apex_portals.full_armor.description": "احصل على طقم دروع الأيبكس بالكامل وارتدِهِ"
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "apex_portals:block/apex_log_top",
+    "side": "apex_portals:block/apex_log"
+  }
+}
